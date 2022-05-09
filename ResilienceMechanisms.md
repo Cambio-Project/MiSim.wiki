@@ -2,14 +2,14 @@
 
 # Timeout
 
-MiSim enofroces a timeout of `8 STU`.  
-It is currenlty not modifiable outside the code.
+MiSim enforces a timeout of `8 STU`.  
+It is currently not modifiable outside the code.
 
 # Retry
 
 A **strategic instance owned** pattern that resents failed requests after a short delay.
 
-## Json Type Names
+## JSON Type Names
 
 - "retry"
 
@@ -30,8 +30,8 @@ All with the following properties:
 | Property | Description | Default |
 | -------- | ----------- | ---------- |
 | `base` | Multiplication base of the approach. | `3` |
-| `baseBackoff` | Base backoff value for the first attempt. | `0.010` |
-| `maxBackoff` | Maximum Backoff | `1` |
+| `baseBackoff` | Base back off value for the first attempt. | `0.010` |
+| `maxBackoff` | Maximum Back off | `1` |
 
 ## Example
 
@@ -53,10 +53,10 @@ All with the following properties:
 
 # Circuit Breaker
 
-A **instance owned** pattern that detects failing connections and employs a fail-fast strategy.
+An **instance owned** pattern that detects failing connections and employs a fail-fast strategy.
 Creates a circuit breaker for each target service independently.
 
-## Json Type Names
+## JSON Type Names
 
 - "circuitbreaker"
 
