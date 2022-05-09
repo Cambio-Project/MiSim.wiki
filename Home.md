@@ -1,14 +1,13 @@
 Welcome to the MiSim Wiki!
 
 1. How-to
-    1. [Running Hello World](./howto/hello-world)
-    2. [Architecture Description](./howto/architecture.md)
-    3. [Experiment Description](./howto/experiment.md)
-    4. [Load Modeling](./howto/load-generator.md)
-    5. [Extending](./howto/extending.md)
-1. [Simulator Argument List](./arguments.md)
+    1. [Running Hello World](HelloWorld)
+    2. [Architecture Description](Architecture)
+    3. [Experiment Description](Experiment)
+    5. [Extending](ExtendingMiSim)
+1. [Simulator Argument List](Arguments)
 1. Features
-    1. [Metrics](./features/Metrics.md)
-    2. [Resilience Mechanisms](./features/Mechanisms.md)
-    3. [Fault Injection](./features/FaultInjection.md)
+    1. [Metrics](OutputMetrics)
+    2. [Resilience Mechanisms](ResilienceMechanisms)
+    3. [Fault Injection](FaultInjection)
 
