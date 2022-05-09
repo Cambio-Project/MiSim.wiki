@@ -1,4 +1,4 @@
-MiSim architecture descriptions consist out of a list of microservice descriptions and and an optional definition of default Network latency.
+MiSim architecture descriptions consist out of a list of microservice descriptions and an optional definition of default Network latency.
 
 ```json
 {
@@ -11,14 +11,14 @@ MiSim architecture descriptions consist out of a list of microservice descriptio
 
 ### Distribution Expression
 
-To model distirbutions MiSim supports a simple distribution expression.
-It shapes a normal distirbutions with a mean and a standard deviation.
-Optionally, the left and right deviation can be specified seperately.
+To model distributions, MiSim supports a simple distribution expression.
+It shapes a normal distribution with a mean and a standard deviation.
+Optionally, the left and right deviation can be specified separately.
 
 | Type                 | Formula                                   | Example  |
 | -------------------- | ----------------------------------------- | -------- |
 | Constant             | `<const>`                                 | `"42"`     |
-| Normal dDistribution | `<mean>+-<std>`                           | `"42+-3"`  |
+| Normal Distribution  | `<mean>+-<std>`                           | `"42+-3"`  |
 | Skewed Distribution  | `<mean>+<leftDeviation>-<rightDeviation>` | `"42+1-3"` |
 
 ### Microservice Description
@@ -61,7 +61,7 @@ Optionally, the left and right deviation can be specified seperately.
 | ------------ | ------------------------------------------ |
 | name         | The name of the operation.                 |
 | demand       | The computational demand of the operation. |
-| dependencies | List of Dependencie descriptions.          |
+| dependencies | List of Dependencies descriptions.          |
 
 #### Example
 
@@ -81,10 +81,10 @@ Optionally, the left and right deviation can be specified seperately.
 | ------------ | ------------------------------------------------------------ |
 | service      | Target service name                                          |
 | operation    | Target operation name                                        |
-| proability   | Probability of the dependency to be needed.                  |
+| probability  | Probability of the dependency to be needed.                  |
 | custom_delay | Custom latency to be used. Overrides default network latency |
 
-Service and operation name can also be combined as fully qualifed name in the _operation_ property, e.g. "service.operation".
+Service and operation name can also be combined as fully qualified name in the _operation_ property, e.g., "service.operation".
 
 #### Example
 
