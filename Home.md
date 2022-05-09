@@ -1,7 +1,7 @@
 Welcome to the MiSim Wiki!
 
 1. How-to
-    1. [Running Hello World](./howto/hello-world.md)
+    1. [Running Hello World](./howto/hello-world)
     2. [Architecture Description](./howto/architecture.md)
     3. [Experiment Description](./howto/experiment.md)
     4. [Load Modeling](./howto/load-generator.md)
