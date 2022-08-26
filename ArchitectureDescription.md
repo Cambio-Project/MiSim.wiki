@@ -81,12 +81,16 @@ Optionally, the left and right deviation can be specified separately.
 | ------------ | ------------------------------------------------------------ |
 | service      | Target service name                                          |
 | operation    | Target operation name                                        |
-| probability  | Probability of the dependency to be needed.                  |
+| probability  | Probability of the dependency to be executed.                |
 | custom_delay | Custom latency to be used. Overrides default network latency |
+| alternativeProbability  | Probability of the dependency to be selected as alternative. |
+| iterations  | Number of repetitions for the execution of subordinate dependencies. |
+| type  | Can be alternative, loop, or basic (default). |
 
+Note that dependencies can be nested with alternatives and loops as intermediate dependencies.
 Service and operation name can also be combined as fully qualified name in the _operation_ property, e.g., "service.operation".
 
-#### Example
+#### Examples
 
 ```json
 {
@@ -95,3 +99,46 @@ Service and operation name can also be combined as fully qualified name in the _
     "probability": 0.5,
     "custom_delay": <Distribution Expression>
 }
+```
+
+```json
+{
+    "name": "INTERNAL_DEP2",
+    "demand": 1,
+    "dependencies": [
+        {
+    	"type": "alternative",
+    	"dependencies": [
+        	{
+			"service": "example-service",
+			"operation": "example-service.get",
+			"alternativeProbability": "0.8"
+		},
+		{
+			"service": "example-service2",
+			"operation": "example-service2.get2",
+			"alternativeProbability": "0.2"
+		}
+		]
+	}
+	]
+}
+```
+```json
+{
+    "name": "INTERNAL_DEP",
+    "demand": 1,
+    "dependencies": [
+	{
+		"type": "loop",
+		"iterations": "2", 
+		"dependencies": [
+		{
+				"service": "gateway",
+				"operation": "INTERNAL_DEP2"
+		}
+		]
+	}
+	]
+}
+```
