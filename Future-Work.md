@@ -1,5 +1,3 @@
-# Future Work
-
 This page contains a list of potential future projects and extensions for MiSim.
 These are rather high-level targets for future releases.
 
@@ -17,14 +15,22 @@ These are rather high-level targets for future releases.
 | Idea 💡 | Fix Dependency Graph | see [Issue 40](https://github.com/Cambio-Project/MiSim/issues/40) |
 | Idea 💡 | Selectable Output Metrics | Instead of outputting all Metrics, just output the ones needed. |
 
-### Resilience Patterns
+### Resilience Mechanisms
 | Status | Name | Description |
-|:--------------------:|:-------------------:|:-------------------| 
+|:--------------------:|:-------------------:|:-------------------|
+| Done ✔️ | Autoscaling | |
+| Done ✔️ | Circuit Breaker | |
+| Done ✔️ | Retry | |
+| Done ✔️ | Load Balancer | |
 | Idea 💡 | Rate Limiter | |
 | Idea 💡 | Throttling | May makes sense in combination with modelling CPU performance degradation |
 | Idea 💡 | Simulating Caching | |
 | Idea 💡 | Bulkheads | |
 | Idea 💡 | Fallback | |
+
+
+***
+
 
 ### Status Legend
 |Label| Meaning|
