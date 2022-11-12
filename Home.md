@@ -10,4 +10,4 @@ Welcome to the MiSim Wiki!
     1. [Metrics](OutputMetrics)
     2. [Resilience Mechanisms](ResilienceMechanisms)
     3. [Fault- and Workloads](FaultAndWorkloads)
-4. [Future Projects/Extensions/Features](FutureWork)
+4. [Future Projects/Extensions/Features](Future-Work)
