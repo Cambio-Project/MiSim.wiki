@@ -4,7 +4,7 @@ These are rather high-level targets for future releases.
 ### Features
 | Status | Name | Description |
 |:--------------------:|:-------------------:|:-------------------|  
-| Done ✔️ <br>(3.1+, external)| Hardware Orchestration | see  |
+| Done ✔️ <br>(3.1+, external)| Kubernetes Orchestration | [see here](https://github.com/DescartesResearch/misim-orchestration) |
 | Done ✔️ (3.1+)| Branching of Requests | Request dependencies can now branch between multiple targets |
 | In Progress ⏳  (target 3.3+) | Asynchronous Output Writing  | Instead of saving all generated output data in memory, it is now written continuously and asynchronously. This hugely improves performance and allows for data analysis even when the simulation should crash. |
 | In Progress ⏳ | Testing Framework Improvements | Currently, the testing framework mainly supports unit testing and a bit of E2E testing (e.g. Reproducibility). The new framework aims to add the option to do integration test by supplying MiSimModel and Experiment Mocks that can be used to acces the inner workings of the simulation during testing.  |
