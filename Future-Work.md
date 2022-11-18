@@ -15,6 +15,7 @@ These are rather high-level targets for future releases.
 | Idea 💡 | Request Paths | Define concrete Paths of specific requests. |
 | Idea 💡 | Fix Dependency Graph | see [Issue 40](https://github.com/Cambio-Project/MiSim/issues/40) |
 | Idea 💡 | Selectable Output Metrics | Instead of outputting all Metrics, just output the ones needed. |
+| Idea 💡 | Cod Start Behavior | |
 
 ### Resilience Mechanisms
 | Status | Name | Description |
