@@ -22,6 +22,7 @@ Execute the following command to start the simulation:
 ```sh
 java -jar ./target/misim.jar -a ./Examples/example_architecture_model.json -e ./Examples/example_experiment_chaosmonkey.json -o ./HelloWorldResults
 ```
+Note that MiSim should be executed using Java 18 (or previous). Newer Java versions are likely to result in failing or corrupted simulation runs!
 
 After the simulation is finished you can check out the simulation output in the `HelloWorldResults` directory.
 
